@@ -1,5 +1,3 @@
-
-
 # Sweta Adhikary
 
 ### BBA Student | Aspiring Business Professional
@@ -14,7 +12,7 @@ Hello! I am **Sweta Adhikary**, currently pursuing a **Bachelor of Business Admi
 
 I completed my secondary and higher secondary education from **Shaw Public School, Kolkata**, under the **Council for the Indian School Certificate Examinations (CISCE)**.
 
-I am interested in business administration, management, finance, and developing professional skills. I look forward to gaining practical experience and building a successful career in the corporate world.
+I am passionate about business administration, management, finance, and continuous learning. I aspire to develop my professional skills and gain practical experience in the corporate environment.
 
 ---
 
@@ -22,7 +20,7 @@ I am interested in business administration, management, finance, and developing 
 
 | Qualification | Institution | Board / University | Passing Year | Percentage |
 |---|---|---|---|---|
-| Class 10 (ICSE) | Shaw Public School | CISCE | 2025 | 83.4% |
+| Class 10 (ICSE) | Shaw Public School | CISCE | 2023 | 83.4% |
 | Class 12 (ISC) | Shaw Public School | CISCE | 2025 | 61.25% |
 | BBA – General | Bhawanipur Global Campus | MAKAUT | Pursuing | — |
 
@@ -42,7 +40,7 @@ I am interested in business administration, management, finance, and developing 
 
 ## 💼 Career Objective
 
-To establish a successful career in business administration by applying my academic knowledge, improving my professional competencies, and gaining practical industry experience. I aspire to contribute to organizational growth while continuously learning and developing my skills.
+To build a successful career in business administration by applying my academic knowledge, enhancing my professional competencies, and gaining practical industry experience. I aim to contribute positively to an organization while continuously improving my knowledge and skills.
 
 ---
 
@@ -78,6 +76,7 @@ To establish a successful career in business administration by applying my acade
 ---
 
 ⭐ *Thank you for visiting my profile!*
+
 
 
 📧 [Send me an Email](mailto:swetaa0904@gmail.com)
